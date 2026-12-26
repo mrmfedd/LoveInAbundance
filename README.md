@@ -10,4 +10,4 @@ Run `node build.mjs`, then open `dist/`. Vercel runs the same command on each pu
 
 Before launch, set `LAUNCHED = true` in `build.mjs`. Until then, search engines are asked not to list the site.
 
-Student quotes carry no names or photos. Add either one only with written permission.
+Student names and photos are shown because written permission was confirmed on December 26, 2026. Confirm it again for any student you add.
